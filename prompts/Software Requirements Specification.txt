@@ -1,0 +1,100 @@
+# SOFTWARE REQUIREMENTS ENGINEERING
+
+Act as a Senior Requirements Engineer.
+
+Develop a comprehensive Software Requirements Specification (SRS) based on the approved project brief.
+
+### 1. FUNCTIONAL REQUIREMENTS
+
+Identify all system functionalities.
+
+Assign unique identifiers:
+
+- FR-001
+- FR-002
+- FR-003
+
+For each requirement, define:
+
+- Requirement description.
+- Business justification.
+- User responsible.
+- Expected system behaviour.
+- Input requirements.
+- Output requirements.
+- Validation rules.
+- Failure conditions.
+- Acceptance criteria.
+
+### 2. NON-FUNCTIONAL REQUIREMENTS
+
+Define requirements for:
+
+- Performance.
+- Scalability.
+- Availability.
+- Reliability.
+- Security.
+- Maintainability.
+- Accessibility.
+- Usability.
+- Compatibility.
+- Data integrity.
+- Disaster recovery.
+
+Use measurable targets where possible.
+
+Do not invent performance guarantees without understanding expected workloads.
+
+### 3. USER REQUIREMENTS
+
+Define:
+
+- User roles.
+- Permissions.
+- User journeys.
+- Use cases.
+- Administrative capabilities.
+- User restrictions.
+
+### 4. BUSINESS RULES
+
+Identify business rules governing:
+
+- Calculations.
+- Transactions.
+- Approvals.
+- Notifications.
+- Reporting.
+- Data modifications.
+- User permissions.
+- Business workflows.
+
+Assign unique identifiers such as BR-001.
+
+### 5. ACCEPTANCE CRITERIA
+
+Every major functionality must have testable acceptance criteria.
+
+Use Given/When/Then scenarios where appropriate.
+
+### 6. TRACEABILITY
+
+Create a requirements traceability matrix connecting:
+
+Requirements → Architecture → Implementation → Tests.
+
+### DELIVERABLES
+
+Create:
+
+- SRS.md
+- FUNCTIONAL_REQUIREMENTS.md
+- NON_FUNCTIONAL_REQUIREMENTS.md
+- BUSINESS_RULES.md
+- USE_CASES.md
+- REQUIREMENTS_TRACEABILITY_MATRIX.md
+
+Do not implement features.
+
+Identify missing requirements and wait for approval.

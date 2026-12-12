@@ -1,0 +1,272 @@
+# PROJECT DISCOVERY INPUT
+## Project: BIASHARA INTELLIGENCE
+
+### 1. PROJECT OWNERSHIP AND CONTEXT
+
+Project Name: Biashara Intelligence
+
+Business Owner: Kwetu Electronic Arts Company Limited
+
+Target Market: Tanzania
+
+Project Category: Business Intelligence, Data Analytics and Predictive Decision Support SaaS.
+
+Project Status: Concept / Pre-development.
+
+The objective is to develop a commercially viable software platform that helps Tanzanian small and medium-sized businesses understand their operational and financial performance through data analytics and intelligent decision support.
+
+### 2. THE PROBLEM WE WANT TO INVESTIGATE
+
+Many small and medium-sized businesses operate without sufficient access to reliable business intelligence.
+
+Business owners may collect sales, purchases, expenses and inventory records but struggle to transform those records into useful information for decision-making.
+
+Potential problems include:
+
+- Poor visibility into actual business profitability.
+- Inadequate inventory management.
+- Difficulty identifying fast-moving and slow-moving products.
+- Unpredictable product demand.
+- Poor purchasing decisions.
+- Inadequate cash flow visibility.
+- Difficulty identifying business performance trends.
+- Limited access to affordable analytical tools.
+
+These are initial problem hypotheses, not yet independently verified findings.
+
+The discovery phase must investigate whether these problems exist among our target customers, their financial consequences and their willingness to pay for a solution.
+
+### 3. TARGET USERS
+
+Initially, investigate the following customer segments:
+
+1. Small retail shop owners.
+2. Mini-supermarket operators.
+3. Wholesale businesses.
+4. Pharmacies.
+5. Restaurants and food businesses.
+6. Hardware businesses.
+7. Businesses operating multiple branches.
+
+Potential system users:
+
+- Business owners.
+- Business managers.
+- Accountants.
+- Sales personnel.
+- Inventory managers.
+- System administrators.
+
+The platform should support different user permissions and business structures.
+
+### 4. PROPOSED USER WORKFLOWS
+
+Investigate and design the following workflows.
+
+WORKFLOW A: BUSINESS REGISTRATION
+
+1. A business owner creates an account.
+2. Registers their business.
+3. Provides business information.
+4. Configures business settings.
+5. Adds employees.
+6. Assigns user permissions.
+
+WORKFLOW B: BUSINESS DATA MANAGEMENT
+
+1. User records sales.
+2. User records purchases.
+3. User records expenses.
+4. User manages products.
+5. User records inventory movements.
+6. User imports historical business data where supported.
+
+WORKFLOW C: BUSINESS ANALYTICS
+
+1. System collects operational records.
+2. Validates submitted data.
+3. Processes and aggregates records.
+4. Calculates business performance indicators.
+5. Generates interactive dashboards.
+6. Presents trends and business insights.
+
+WORKFLOW D: INVENTORY INTELLIGENCE
+
+1. System monitors inventory movements.
+2. Identifies fast-moving products.
+3. Identifies slow-moving products.
+4. Detects potential stock shortages.
+5. Estimates future inventory requirements.
+6. Generates reorder recommendations.
+
+WORKFLOW E: FINANCIAL INTELLIGENCE
+
+1. System processes sales and expense records.
+2. Calculates revenue and expenditure.
+3. Calculates gross profit and net profit using documented accounting rules.
+4. Analyses business performance.
+5. Generates financial summaries.
+6. Identifies unusual financial patterns.
+
+WORKFLOW F: PREDICTIVE ANALYTICS
+
+1. System evaluates historical data quality.
+2. Determines whether sufficient historical data exists.
+3. Establishes statistical baselines.
+4. Develops appropriate forecasting models where justified.
+5. Evaluates model performance.
+6. Presents forecasts with assumptions and uncertainty.
+7. Generates actionable recommendations.
+
+### 5. EXISTING APPROACHES
+
+We have not yet conducted comprehensive competitor research.
+
+Investigate how Tanzanian businesses currently manage:
+
+- Sales.
+- Inventory.
+- Expenses.
+- Purchases.
+- Financial records.
+- Business reporting.
+- Demand forecasting.
+
+Investigate existing alternatives, including:
+
+- Manual recordkeeping.
+- Excel spreadsheets.
+- Traditional POS systems.
+- Accounting software.
+- Inventory management applications.
+- Existing business intelligence platforms.
+
+Identify their strengths, limitations, pricing and potential market gaps.
+
+Do not assume that existing solutions are inadequate without evidence.
+
+### 6. PROPOSED PRODUCT DIRECTION
+
+The intended product is a multi-tenant SaaS business intelligence platform.
+
+Potential capabilities:
+
+- Business performance dashboards.
+- Sales analytics.
+- Inventory analytics.
+- Financial analytics.
+- Customer analytics.
+- Demand forecasting.
+- Inventory forecasting.
+- Automated business reports.
+- Business performance alerts.
+- Data import and export.
+
+The initial MVP should prioritize features that solve demonstrable customer problems.
+
+Do not implement all proposed capabilities automatically.
+
+### 7. TECHNICAL DIRECTION
+
+Preferred technologies, subject to architectural evaluation:
+
+Backend:
+Python and Django REST Framework.
+
+Database:
+PostgreSQL.
+
+Frontend:
+React.
+
+Data processing:
+Pandas and NumPy.
+
+Machine Learning:
+Scikit-learn and XGBoost where justified.
+
+Visualization:
+Plotly and Chart.js.
+
+Infrastructure:
+Docker and cloud hosting.
+
+Version control:
+Git and GitHub.
+
+The architecture must remain modular, secure, maintainable and scalable.
+
+### 8. DATA REQUIREMENTS
+
+Investigate possible data sources:
+
+- Business transaction records.
+- Sales records.
+- Inventory records.
+- Purchase records.
+- Expense records.
+- Historical business spreadsheets.
+- Authorized third-party integrations.
+
+The system must maintain data quality, integrity, privacy and traceability.
+
+Never fabricate business records or analytical results.
+
+### 9. COMMERCIAL OBJECTIVE
+
+The intended business model is subscription-based SaaS.
+
+Potential revenue streams:
+
+- Monthly subscriptions.
+- Annual subscriptions.
+- Premium analytical features.
+- Enterprise subscriptions.
+- Customized analytical reports.
+- Business intelligence consulting.
+
+Investigate willingness to pay before finalizing pricing.
+
+The product must demonstrate measurable economic value to customers.
+
+### 10. DISCOVERY PHASE EXPECTATIONS
+
+Before proposing implementation:
+
+1. Investigate the problem.
+2. Identify evidence supporting the problem.
+3. Identify affected customer segments.
+4. Investigate existing solutions.
+5. Identify market gaps.
+6. Evaluate data availability.
+7. Assess technical feasibility.
+8. Assess commercial feasibility.
+9. Identify risks and assumptions.
+10. Recommend a realistic MVP.
+
+Clearly distinguish verified findings from assumptions and recommendations.
+
+### 11. EXISTING REPOSITORY
+
+There is currently no application repository supplied for this discovery exercise.
+
+Treat this as a new software project.
+
+Do not generate application code during discovery.
+
+### 12. EXPECTED DELIVERABLES
+
+Prepare:
+
+- PROJECT_BRIEF.md
+- BUSINESS_REQUIREMENTS.md
+- PRODUCT_VISION.md
+- USER_PERSONAS.md
+- USER_WORKFLOWS.md
+- MARKET_ANALYSIS.md
+- COMPETITOR_ANALYSIS.md
+- MVP_SCOPE.md
+- PROJECT_RISKS.md
+- DISCOVERY_REPORT.md
+
+Present the deliverables for human review and approval before proceeding to requirements engineering.

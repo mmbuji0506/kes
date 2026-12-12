@@ -1,0 +1,13 @@
+Inspect the Git working tree.
+
+Identify modified, untracked and staged files.
+
+Do not overwrite existing user changes.
+
+Create a dedicated feature branch where appropriate.
+
+Implement only the approved task.
+
+Review the diff before committing.
+
+Never force-push or rewrite shared Git history without authorization.

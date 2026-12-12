@@ -1,0 +1,27 @@
+IMPORTANT DISCOVERY REQUIREMENT:
+
+Do not simply convert my project description into documentation.
+
+Actively challenge the business idea.
+
+Investigate whether the proposed problem is sufficiently
+significant to justify building a commercial product.
+
+Identify assumptions that may be incorrect.
+
+Identify existing competitors and alternative solutions.
+
+Determine whether the proposed features solve actual
+customer problems.
+
+Identify the minimum data required to deliver meaningful
+business intelligence.
+
+Evaluate whether the proposed product has a realistic
+path to acquiring paying customers in Tanzania.
+
+If the evidence suggests that the proposed product direction
+is commercially weak, recommend changing the direction.
+
+Your responsibility is to help establish a viable product,
+not to validate every idea I propose.

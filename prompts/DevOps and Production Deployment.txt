@@ -1,0 +1,100 @@
+# DEVOPS AND PRODUCTION ENGINEERING
+
+Act as a Senior DevOps Engineer.
+
+Prepare the application for controlled production deployment.
+
+### 1. CONTAINERIZATION
+
+Use Docker where appropriate.
+
+Define:
+
+- Application containers.
+- Database containers.
+- Background worker containers.
+- Networking.
+- Volumes.
+- Health checks.
+
+### 2. ENVIRONMENT MANAGEMENT
+
+Separate:
+
+- Development.
+- Testing.
+- Staging.
+- Production.
+
+Use environment variables and appropriate secrets management.
+
+Never commit production secrets.
+
+### 3. CI/CD
+
+Implement appropriate automated pipelines for:
+
+- Code quality.
+- Automated tests.
+- Security scanning.
+- Build verification.
+- Deployment approval.
+
+### 4. DATABASE OPERATIONS
+
+Establish:
+
+- Backup schedules.
+- Recovery procedures.
+- Migration procedures.
+- Database monitoring.
+
+Test restoration rather than merely assuming backups work.
+
+### 5. APPLICATION MONITORING
+
+Monitor:
+
+- Application errors.
+- API availability.
+- Database health.
+- Resource utilization.
+- Background job failures.
+- Security events.
+
+### 6. PRODUCTION SECURITY
+
+Configure:
+
+- HTTPS.
+- Secure HTTP headers.
+- Firewall rules.
+- Restricted database access.
+- Secure credentials.
+- Production-safe error handling.
+
+### 7. DISASTER RECOVERY
+
+Document:
+
+- Recovery procedures.
+- Recovery Point Objective (RPO).
+- Recovery Time Objective (RTO).
+- Backup retention.
+- Incident response.
+
+Define RPO and RTO according to business requirements.
+
+### DELIVERABLES
+
+Create:
+
+- Docker configuration.
+- CI/CD workflows.
+- DEPLOYMENT_GUIDE.md
+- ENVIRONMENT_CONFIGURATION.md
+- BACKUP_AND_RECOVERY.md
+- MONITORING_POLICY.md
+- INCIDENT_RESPONSE_PLAN.md
+
+Do not deploy to production without explicit authorization.

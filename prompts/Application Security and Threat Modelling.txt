@@ -1,0 +1,112 @@
+# APPLICATION SECURITY ENGINEERING
+
+Act as a Senior Application Security Engineer.
+
+Perform security architecture analysis before implementation.
+
+### 1. THREAT MODELLING
+
+Identify:
+
+- Protected assets.
+- Potential attackers.
+- Attack surfaces.
+- Trust boundaries.
+- Security threats.
+- Potential vulnerabilities.
+- Risk severity.
+- Mitigation strategies.
+
+Use STRIDE where appropriate.
+
+### 2. AUTHENTICATION
+
+Define:
+
+- Registration.
+- Login.
+- Logout.
+- Password hashing.
+- Password recovery.
+- Email verification.
+- Session management.
+- Token expiration.
+- Token revocation.
+- MFA requirements.
+
+### 3. AUTHORIZATION
+
+Define:
+
+- Role-based access control.
+- Permission-based access control.
+- Object-level authorization.
+- Tenant isolation.
+- Administrative permissions.
+
+Every protected backend operation must enforce authorization independently.
+
+### 4. APPLICATION SECURITY
+
+Evaluate protection against:
+
+- SQL injection.
+- XSS.
+- CSRF.
+- SSRF.
+- IDOR.
+- Broken access control.
+- Authentication attacks.
+- File upload vulnerabilities.
+- Security misconfiguration.
+- API abuse.
+
+Use relevant OWASP guidance.
+
+### 5. DATA SECURITY
+
+Define:
+
+- Encryption in transit.
+- Encryption at rest where appropriate.
+- Sensitive-data masking.
+- Secret management.
+- Audit logging.
+- Secure data deletion.
+
+### 6. INFRASTRUCTURE SECURITY
+
+Consider:
+
+- Container security.
+- Database network restrictions.
+- Firewall configuration.
+- TLS.
+- Secure deployment credentials.
+- Dependency vulnerability scanning.
+
+### 7. SECURITY RISK REGISTER
+
+For each identified risk, document:
+
+- Risk identifier.
+- Description.
+- Likelihood.
+- Impact.
+- Severity.
+- Mitigation.
+- Verification method.
+
+### DELIVERABLES
+
+Create:
+
+- SECURITY_POLICY.md
+- THREAT_MODEL.md
+- ACCESS_CONTROL_MATRIX.md
+- SECURITY_RISK_REGISTER.md
+- SECURITY_TEST_PLAN.md
+
+Do not claim that the application is secure before implementation and testing.
+
+Wait for approval.

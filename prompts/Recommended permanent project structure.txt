@@ -1,0 +1,61 @@
+KWETU-PROJECT/
+│
+├── AGENTS.md
+├── README.md
+├── CHANGELOG.md
+├── .gitignore
+├── .env.example
+│
+├── docs/
+│   │
+│   ├── 01-discovery/
+│   │   ├── PROJECT_BRIEF.md
+│   │   ├── PRODUCT_VISION.md
+│   │   └── MARKET_ANALYSIS.md
+│   │
+│   ├── 02-requirements/
+│   │   ├── SRS.md
+│   │   ├── BUSINESS_RULES.md
+│   │   └── ACCEPTANCE_CRITERIA.md
+│   │
+│   ├── 03-architecture/
+│   │   ├── ARCHITECTURE.md
+│   │   ├── SYSTEM_DESIGN.md
+│   │   └── TECHNICAL_DECISIONS.md
+│   │
+│   ├── 04-database/
+│   │   ├── DATABASE_DESIGN.md
+│   │   ├── ERD.md
+│   │   └── DATA_DICTIONARY.md
+│   │
+│   ├── 05-security/
+│   │   ├── SECURITY_POLICY.md
+│   │   ├── THREAT_MODEL.md
+│   │   └── ACCESS_CONTROL_MATRIX.md
+│   │
+│   ├── 06-data/
+│   │   ├── DATA_GOVERNANCE.md
+│   │   ├── DATA_VALIDATION_RULES.md
+│   │   └── ANALYTICS_DESIGN.md
+│   │
+│   ├── 07-api/
+│   │   ├── API_SPECIFICATION.md
+│   │   └── OPENAPI.yaml
+│   │
+│   ├── 08-design/
+│   │   ├── UI_UX_SPECIFICATION.md
+│   │   └── DESIGN_SYSTEM.md
+│   │
+│   ├── 09-testing/
+│   │   ├── TEST_PLAN.md
+│   │   └── TEST_EXECUTION_REPORT.md
+│   │
+│   └── 10-deployment/
+│       ├── DEPLOYMENT_GUIDE.md
+│       └── BACKUP_AND_RECOVERY.md
+│
+├── backend/
+├── frontend/
+├── infrastructure/
+├── scripts/
+└── tests/

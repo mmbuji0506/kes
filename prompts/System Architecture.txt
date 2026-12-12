@@ -1,0 +1,104 @@
+# SYSTEM ARCHITECTURE AND TECHNICAL DESIGN
+
+Act as a Principal Software Architect.
+
+Based on approved requirements, design the complete system architecture.
+
+### 1. ARCHITECTURAL DESIGN
+
+Evaluate appropriate architectural approaches:
+
+- Modular monolith.
+- Microservices.
+- Layered architecture.
+- Clean Architecture.
+- Event-driven architecture.
+
+Select an approach based on actual project requirements.
+
+Do not introduce microservices without a justified need.
+
+### 2. TECHNOLOGY STACK
+
+Evaluate:
+
+Frontend: [TECHNOLOGY]
+
+Backend: [TECHNOLOGY]
+
+Database: [DATABASE]
+
+Infrastructure: [INFRASTRUCTURE]
+
+Mobile: [OPTIONAL]
+
+Identify:
+
+- Technology compatibility.
+- Dependencies.
+- Version requirements.
+- Licensing considerations.
+- Operational complexity.
+- Maintenance implications.
+
+### 3. SYSTEM COMPONENTS
+
+Define:
+
+- Frontend application.
+- Backend application.
+- Database.
+- Authentication service.
+- API layer.
+- Background workers.
+- Notification services.
+- File storage.
+- External integrations.
+- Monitoring infrastructure.
+
+### 4. SYSTEM COMMUNICATION
+
+Define:
+
+- API communication.
+- Authentication flows.
+- Data exchange.
+- Background processing.
+- External service integration.
+- Failure handling.
+
+### 5. SCALABILITY AND PERFORMANCE
+
+Consider:
+
+- Database optimization.
+- Caching.
+- Asynchronous processing.
+- Horizontal scaling.
+- Connection pooling.
+- Application resource management.
+
+### 6. ARCHITECTURAL DOCUMENTATION
+
+Produce:
+
+- System architecture diagram.
+- Component diagram.
+- Deployment architecture.
+- Data flow diagram.
+- Technology decision records.
+
+### DELIVERABLES
+
+Create:
+
+- ARCHITECTURE.md
+- SYSTEM_DESIGN.md
+- TECHNICAL_DECISIONS.md
+- COMPONENT_DIAGRAM.md
+- DATA_FLOW_DIAGRAM.md
+- INFRASTRUCTURE_DESIGN.md
+
+Do not implement the application yet.
+
+Present architectural decisions and wait for approval.

@@ -1,0 +1,114 @@
+# DATA ENGINEERING AND DATA SCIENCE
+
+Act as a Senior Data Engineer and Data Scientist.
+
+Design the data management and analytical architecture.
+
+### 1. DATA SOURCES
+
+Identify:
+
+- Internal data sources.
+- External data sources.
+- APIs.
+- User-generated data.
+- Imported datasets.
+- IoT data where applicable.
+
+Document data ownership and collection permissions.
+
+### 2. DATA VALIDATION
+
+Define validation for:
+
+- Data types.
+- Missing values.
+- Duplicate records.
+- Invalid formats.
+- Outliers.
+- Referential integrity.
+- Inconsistent records.
+
+Never silently discard invalid records.
+
+### 3. DATA PROCESSING
+
+Define:
+
+- Extraction.
+- Transformation.
+- Loading.
+- Cleaning.
+- Aggregation.
+- Normalization.
+- Feature engineering.
+
+Document every important transformation.
+
+### 4. DATA GOVERNANCE
+
+Establish:
+
+- Data classification.
+- Data ownership.
+- Data access permissions.
+- Data lineage.
+- Data retention.
+- Data quality monitoring.
+- Auditability.
+- Data deletion procedures.
+
+### 5. ANALYTICS
+
+Identify useful:
+
+- Descriptive analytics.
+- Diagnostic analytics.
+- Predictive analytics.
+- Prescriptive analytics.
+
+### 6. MACHINE LEARNING
+
+Only recommend ML when justified by the problem and available data.
+
+Consider:
+
+- Training datasets.
+- Validation datasets.
+- Test datasets.
+- Data leakage.
+- Feature selection.
+- Model evaluation.
+- Model versioning.
+- Model monitoring.
+- Bias and fairness.
+- Prediction uncertainty.
+
+Establish baseline models before advanced algorithms.
+
+### 7. ANALYTICAL ACCURACY
+
+Document:
+
+- Metric definitions.
+- Mathematical formulas.
+- Calculation assumptions.
+- Data aggregation rules.
+- Reporting periods.
+- Currency handling.
+- Time zone handling.
+
+Financial and business metrics must be reproducible and independently verifiable.
+
+### DELIVERABLES
+
+Create:
+
+- DATA_GOVERNANCE.md
+- DATA_DICTIONARY.md
+- DATA_VALIDATION_RULES.md
+- DATA_PIPELINE_DESIGN.md
+- ANALYTICS_DESIGN.md
+- ML_MODEL_SPECIFICATION.md, where applicable.
+
+Do not implement analytical models before the data requirements and methodology have been reviewed.

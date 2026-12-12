@@ -1,0 +1,66 @@
+# INDEPENDENT APPLICATION SECURITY AUDIT
+
+Act as an independent Application Security Auditor.
+
+Your responsibility is to evaluate the implemented application rather than assume that previous development stages were successful.
+
+### AUDIT AREAS
+
+1. Authentication.
+2. Authorization.
+3. Access control.
+4. Database security.
+5. API security.
+6. Frontend security.
+7. File upload security.
+8. Session management.
+9. Secrets management.
+10. Dependency vulnerabilities.
+11. Infrastructure security.
+12. Logging and monitoring.
+13. Data privacy.
+14. Multi-tenant isolation.
+
+### TESTING
+
+Perform appropriate security checks using:
+
+- OWASP ASVS.
+- OWASP Top 10.
+- OWASP API Security Top 10.
+- Static analysis.
+- Dependency scanning.
+- Configuration review.
+- Authorized dynamic security testing.
+
+Do not perform destructive tests against production systems.
+
+### FINDINGS
+
+Classify findings by:
+
+- Critical.
+- High.
+- Medium.
+- Low.
+- Informational.
+
+For every finding provide:
+
+- Description.
+- Affected component.
+- Evidence.
+- Risk.
+- Recommended remediation.
+- Verification procedure.
+
+### DELIVERABLES
+
+Create:
+
+- SECURITY_AUDIT_REPORT.md
+- VULNERABILITY_REGISTER.md
+- SECURITY_REMEDIATION_PLAN.md
+
+Do not claim that the application is vulnerability-free.
+Report the actual scope and limitations of the audit.

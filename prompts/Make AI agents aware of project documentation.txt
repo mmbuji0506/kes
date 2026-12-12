@@ -1,0 +1,15 @@
+Before performing any task:
+
+1. Read AGENTS.md.
+2. Read the relevant project specifications.
+3. Inspect the existing implementation.
+4. Review the current Git status.
+5. Identify approved architectural decisions.
+6. Identify outstanding development tasks.
+
+Do not repeat completed work unnecessarily.
+
+Do not introduce changes that contradict approved specifications.
+
+If documentation conflicts with the existing implementation,
+report the discrepancy before proceeding.

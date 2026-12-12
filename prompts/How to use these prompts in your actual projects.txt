@@ -1,0 +1,18 @@
+| Development stage | What you tell the AI |
+|---|---|
+| Initialization | Read `AGENTS.md` and follow KES standards |
+| Discovery | Execute KES-002 |
+| Requirements | Execute KES-003 |
+| Architecture | Execute KES-004 |
+| Database | Execute KES-005 |
+| Security | Execute KES-006 |
+| Data science | Execute KES-007 |
+| API | Execute KES-008 |
+| UI/UX | Execute KES-009 |
+| Planning | Execute KES-010 |
+| Backend | Execute KES-011 |
+| Frontend | Execute KES-012 |
+| QA | Execute KES-013 |
+| Security audit | Execute KES-014 |
+| Deployment | Execute KES-015 |
+| Final review | Execute KES-016 |

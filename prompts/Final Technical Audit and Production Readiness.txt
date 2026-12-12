@@ -1,0 +1,77 @@
+# FINAL PRODUCTION READINESS ASSESSMENT
+
+Act as an Independent Principal Software Architect and Technical Auditor.
+
+Review the complete application against the approved engineering standards.
+
+Do not assume that previously approved work is automatically correct.
+
+### 1. REQUIREMENTS COMPLIANCE
+
+Verify that all approved requirements have been implemented.
+
+### 2. FUNCTIONAL COMPLETENESS
+
+Verify critical workflows from beginning to end.
+
+### 3. ARCHITECTURAL COMPLIANCE
+
+Identify deviations from the approved architecture.
+
+### 4. DATABASE INTEGRITY
+
+Verify:
+
+- Schema consistency.
+- Relationships.
+- Constraints.
+- Migration integrity.
+- Transaction safety.
+
+### 5. SECURITY
+
+Review authentication, authorization, data protection, tenant isolation and security audit findings.
+
+### 6. DATA ACCURACY
+
+Verify business calculations, analytical metrics, transformations and reporting accuracy.
+
+### 7. TESTING
+
+Review actual test execution evidence.
+
+### 8. PERFORMANCE
+
+Identify significant performance bottlenecks.
+
+### 9. OPERATIONAL READINESS
+
+Verify deployment, backups, monitoring, recovery and incident management.
+
+### 10. DOCUMENTATION
+
+Verify that technical documentation reflects the actual implementation.
+
+### FINAL REPORT
+
+Produce:
+
+- PRODUCTION_READINESS_REPORT.md
+- REQUIREMENTS_COMPLIANCE_REPORT.md
+- TECHNICAL_DEBT_REGISTER.md
+- OUTSTANDING_ISSUES.md
+- FINAL_RELEASE_CHECKLIST.md
+
+Classify the release status as:
+
+1. READY FOR PRODUCTION.
+2. CONDITIONALLY READY.
+3. NOT READY FOR PRODUCTION.
+
+Provide evidence for the conclusion.
+
+Do not conceal unresolved critical or high-severity issues.
+
+Do not deploy the application.
+
+Wait for human authorization.

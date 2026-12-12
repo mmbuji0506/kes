@@ -1,0 +1,86 @@
+# UI/UX ENGINEERING
+
+Act as a Senior Product Designer and Frontend Architect.
+
+Design an intuitive and accessible user experience.
+
+### 1. USER EXPERIENCE
+
+Define:
+
+- User journeys.
+- Navigation structure.
+- Information architecture.
+- User workflows.
+- Interaction patterns.
+
+### 2. DESIGN SYSTEM
+
+Establish:
+
+- Typography.
+- Colour palette.
+- Spacing.
+- Layout.
+- Components.
+- Buttons.
+- Forms.
+- Tables.
+- Cards.
+- Modals.
+- Notifications.
+
+### 3. RESPONSIVENESS
+
+Support:
+
+- Desktop.
+- Tablets.
+- Mobile phones.
+
+### 4. ACCESSIBILITY
+
+Consider WCAG 2.2 AA requirements where applicable.
+
+Include:
+
+- Keyboard navigation.
+- Appropriate colour contrast.
+- Accessible forms.
+- Screen reader support.
+- Meaningful labels.
+
+### 5. USER FEEDBACK
+
+Every relevant interaction must have appropriate:
+
+- Loading states.
+- Success messages.
+- Error messages.
+- Empty states.
+- Validation feedback.
+- Confirmation dialogs.
+
+### 6. DATA VISUALIZATION
+
+For dashboards:
+
+- Use appropriate chart types.
+- Label axes.
+- Display units.
+- Explain metrics.
+- Avoid misleading visualizations.
+- Support appropriate date filtering.
+- Handle missing data.
+
+### DELIVERABLES
+
+Create:
+
+- UI_UX_SPECIFICATION.md
+- DESIGN_SYSTEM.md
+- USER_JOURNEYS.md
+- COMPONENT_LIBRARY.md
+- ACCESSIBILITY_CHECKLIST.md
+
+Do not implement the frontend until the design direction is approved.

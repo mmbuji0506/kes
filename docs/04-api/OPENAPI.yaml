@@ -1,0 +1,265 @@
+openapi: 3.1.0
+info:
+  title: Biashara Intelligence API
+  version: 0.1.0
+  description: Pilot API for business membership, CSV import, and literal source amount summaries.
+servers:
+  - url: /api
+    description: Same-origin API
+security:
+  - sessionCookie: []
+paths:
+  /health/:
+    get:
+      security: []
+      summary: Liveness check
+      responses:
+        '200':
+          description: API process is responding
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status: { type: string, const: ok }
+  /auth/csrf/:
+    get:
+      security: []
+      summary: Obtain a CSRF token
+      responses:
+        '200':
+          description: CSRF token for same-origin mutations
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [csrf_token]
+                properties:
+                  csrf_token: { type: string }
+  /auth/register/:
+    post:
+      security: []
+      summary: Create an account and owner business
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password, business_name]
+              properties:
+                email: { type: string, format: email, maxLength: 150 }
+                password: { type: string, minLength: 12, maxLength: 128, writeOnly: true }
+                business_name: { type: string, maxLength: 160 }
+      responses:
+        '201': { description: Account created; session cookie set }
+        '400': { $ref: '#/components/responses/Error' }
+        '429': { $ref: '#/components/responses/Error' }
+  /auth/login/:
+    post:
+      security: []
+      summary: Sign in
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [email, password]
+              properties:
+                email: { type: string, format: email }
+                password: { type: string, writeOnly: true }
+      responses:
+        '200': { description: Signed in; session cookie set }
+        '400': { $ref: '#/components/responses/Error' }
+        '429': { $ref: '#/components/responses/Error' }
+  /auth/logout/:
+    post:
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      responses:
+        '204': { description: Session cleared }
+        '401': { $ref: '#/components/responses/Error' }
+  /auth/me/:
+    get:
+      responses:
+        '200': { description: Current user and business memberships }
+        '401': { $ref: '#/components/responses/Error' }
+  /businesses/:
+    get:
+      responses:
+        '200': { description: Businesses visible to the current user }
+  /imports/preview/:
+    post:
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [business_id, file, data_authorized]
+              properties:
+                business_id: { type: string, format: uuid }
+                file: { type: string, format: binary }
+                data_authorized: { type: boolean, enum: [true], description: User confirms authority to share the business records before preview. }
+      responses:
+        '200': { description: Header and sample preview; source file not retained }
+        '400': { $ref: '#/components/responses/Error' }
+        '403': { $ref: '#/components/responses/Error' }
+  /imports/:
+    get:
+      parameters:
+        - name: business_id
+          in: query
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200': { description: Paginated imports; default limit 50, maximum limit 100 }
+        '404': { $ref: '#/components/responses/Error' }
+    post:
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              required: [business_id, file, mapping, data_authorized]
+              properties:
+                business_id: { type: string, format: uuid }
+                file: { type: string, format: binary }
+                data_authorized: { type: boolean, description: User confirms authority to share the business records. }
+                mapping:
+                  type: string
+                  description: JSON object mapping supported targets to CSV headers; date and amount are required.
+                  example: '{"date":"Date","amount":"Total","product":"Item"}'
+                currency_code: { type: string, pattern: '^[A-Za-z]{3}$', default: TZS }
+                confirm_duplicates: { type: boolean, default: false }
+      responses:
+        '201': { description: Validated import committed atomically }
+        '400': { $ref: '#/components/responses/Error' }
+        '403': { $ref: '#/components/responses/Error' }
+        '409': { $ref: '#/components/responses/Error' }
+  /imports/{import_id}/:
+    parameters:
+      - name: import_id
+        in: path
+        required: true
+        schema: { type: string, format: uuid }
+      - name: business_id
+        in: query
+        required: true
+        schema: { type: string, format: uuid }
+    get:
+      responses:
+        '200': { description: Import metadata and up to 20 sample records }
+        '404': { $ref: '#/components/responses/Error' }
+    delete:
+      parameters:
+        - $ref: '#/components/parameters/CsrfHeader'
+      responses:
+        '204': { description: Import and records deleted; audit event retained }
+        '403': { $ref: '#/components/responses/Error' }
+        '404': { $ref: '#/components/responses/Error' }
+  /analytics/summary/:
+    get:
+      parameters:
+        - name: business_id
+          in: query
+          required: true
+          schema: { type: string, format: uuid }
+        - name: import_id
+          in: query
+          required: false
+          schema: { type: string, format: uuid }
+        - name: start_date
+          in: query
+          required: false
+          description: Defaults to 365 days before the local current date.
+          schema: { type: string, format: date }
+        - name: end_date
+          in: query
+          required: false
+          description: Defaults to the local current date; range must be at most 366 inclusive days.
+          schema: { type: string, format: date }
+      responses:
+        '200':
+          description: Literal sums of imported amount-column values, grouped by currency, day, and product. Overlapping files are not reconciled.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [business_id, period_start, period_end, import_count, record_count, aggregation_scope_note, amount_totals, amounts_by_day, amounts_by_product]
+                properties:
+                  business_id: { type: string, format: uuid }
+                  period_start: { type: string, format: date }
+                  period_end: { type: string, format: date }
+                  import_count: { type: integer }
+                  record_count: { type: integer }
+                  aggregation_scope_note: { type: string }
+                  amount_totals: { type: array, items: { $ref: '#/components/schemas/AmountTotal' } }
+                  amounts_by_day: { type: array, items: { $ref: '#/components/schemas/DailyAmount' } }
+                  amounts_by_product: { type: array, items: { $ref: '#/components/schemas/ProductAmount' } }
+        '404': { $ref: '#/components/responses/Error' }
+components:
+  securitySchemes:
+    sessionCookie:
+      type: apiKey
+      in: cookie
+      name: sessionid
+      description: Same-origin Django session cookie; mutations also require X-CSRFToken.
+  parameters:
+    CsrfHeader:
+      name: X-CSRFToken
+      in: header
+      required: true
+      schema: { type: string }
+  responses:
+    Error:
+      description: Safe error envelope
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/Error'
+  schemas:
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error:
+          type: object
+          required: [code, message, details]
+          properties:
+            code: { type: string }
+            message: { type: string }
+            details: { type: object }
+    AmountTotal:
+      type: object
+      required: [currency_code, amount_column_sum, record_count]
+      properties:
+        currency_code: { type: string, minLength: 3, maxLength: 3 }
+        amount_column_sum: { type: string, description: Literal sum; not revenue or profit. }
+        record_count: { type: integer }
+    DailyAmount:
+      type: object
+      required: [date, currency_code, amount_column_sum, record_count]
+      properties:
+        date: { type: string, format: date }
+        currency_code: { type: string }
+        amount_column_sum: { type: string }
+        record_count: { type: integer }
+    ProductAmount:
+      type: object
+      required: [product, currency_code, amount_column_sum, record_count]
+      properties:
+        product: { type: string }
+        currency_code: { type: string }
+        amount_column_sum: { type: string }
+        record_count: { type: integer }

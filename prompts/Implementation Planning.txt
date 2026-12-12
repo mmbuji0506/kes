@@ -1,0 +1,68 @@
+# SOFTWARE IMPLEMENTATION PLANNING
+
+Act as a Technical Project Manager and Senior Software Engineer.
+
+Using the approved requirements and architecture, create an implementation roadmap.
+
+### TASK BREAKDOWN
+
+Divide the application into:
+
+- Development phases.
+- Modules.
+- Features.
+- Technical tasks.
+- Dependencies.
+
+Assign each task a unique identifier.
+
+### PRIORITIZATION
+
+Classify tasks as:
+
+- Critical.
+- High.
+- Medium.
+- Low.
+
+Identify technical dependencies and implementation risks.
+
+### DEVELOPMENT ORDER
+
+Prioritize:
+
+1. Project infrastructure.
+2. Database foundation.
+3. Authentication.
+4. Authorization.
+5. Core business functionality.
+6. API development.
+7. Frontend integration.
+8. Analytics.
+9. Advanced features.
+10. Optimization.
+
+Adapt this sequence to the approved architecture.
+
+### ACCEPTANCE CRITERIA
+
+Every task must have:
+
+- Description.
+- Requirements reference.
+- Dependencies.
+- Expected outcome.
+- Acceptance criteria.
+- Testing requirements.
+
+### DELIVERABLES
+
+Create:
+
+- IMPLEMENTATION_ROADMAP.md
+- DEVELOPMENT_TASKS.md
+- DEVELOPMENT_MILESTONES.md
+
+Do not implement the entire application in one operation.
+
+Wait for approval of the implementation roadmap.

@@ -1,0 +1,13 @@
+Provide implementation evidence for authentication.
+
+Include:
+
+1. Relevant source files.
+2. Database models.
+3. API endpoints.
+4. Permission implementation.
+5. Automated tests.
+6. Actual test execution results.
+7. Identified security limitations.
+
+Do not provide a completion claim without evidence.
